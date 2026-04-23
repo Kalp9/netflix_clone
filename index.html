@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Clone</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.logo {
+    color: #e50914;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+.btn {
+    background: #e50914;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://assets.nflxext.com/ffe/siteui/vlv3/hero-bg.jpg') center/cover;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    top: 40%;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+.hero p {
+    margin: 10px 0;
+}
+
+/* ROWS */
+.row {
+    margin: 40px 20px;
+}
+
+.row h2 {
+    margin-bottom: 10px;
+}
+
+.row-posters {
+    display: flex;
+    overflow-x: scroll;
+    gap: 10px;
+}
+
+.row-posters::-webkit-scrollbar {
+    display: none;
+}
+
+.poster {
+    width: 200px;
+    border-radius: 6px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.poster:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="logo">NETFLIX</div>
+    <a href="#" class="btn">Sign In</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Unlimited movies, TV shows, and more.</h1>
+        <p>Watch anywhere. Cancel anytime.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<!-- MOVIE ROW -->
+<div class="row">
+    <h2>Trending Now</h2>
+    <div class="row-posters">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/8Y43POKjjKDGI9MH89NW0NAzzp8.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/6agKYU5IQFpuDyUYPu39w7UCRrJ.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg">
+    </div>
+</div>
+
+<!-- MOVIE ROW -->
+<div class="row">
+    <h2>Top Rated</h2>
+    <div class="row-posters">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/5KCVkau1HEl7ZzfPsKAPM0sMiKc.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/xGuOF1T3WmPsAcQEQJfnG7Ud9f8.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/3bhkrj58Vtu7enYsRolD1fZdja1.jpg">
+        <img class="poster" src="https://image.tmdb.org/t/p/w300/2TeJfUZMGolfDdW6DKhfIWqvq8y.jpg">
+    </div>
+</div>
+
+<footer>
+    Netflix Clone © 2026
+</footer>
+
+</body>
+</html>
